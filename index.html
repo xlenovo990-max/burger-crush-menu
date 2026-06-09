@@ -1,0 +1,214 @@
+# burger-crush-menu
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BURGER CRUSH | Premium Fast Food Menu</title>
+    
+    <style>
+        /* =========================================================
+           FAST FOOD APPETITE THEME (Deep Charcoal & Electric Orange)
+           ========================================================= */
+        body {
+            background-color: #121212; /* Dark professional mode */
+            color: #ffffff;
+            font-family: 'Impact', 'Arial Black', sans-serif; /* Bold American diner style */
+            margin: 0;
+            padding: 0;
+            text-align: center;
+        }
+
+        .header {
+            padding: 30px 20px;
+            background: linear-gradient(180deg, #ff5722 0%, #121212 100%); /* Appetite-stimulating orange gradient */
+        }
+
+        .logo {
+            font-size: 3rem;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin: 0;
+            text-shadow: 3px 3px 0px #ffcc00; /* Classic American cheese yellow shadow */
+        }
+
+        .slogan {
+            font-family: 'Arial', sans-serif;
+            color: #ffcc00;
+            font-size: 1rem;
+            margin-top: 5px;
+            font-weight: bold;
+        }
+
+        /* =========================================================
+           HIGH-CONVERSION HIERARCHY: HERO BESTSELLER BOX
+           ========================================================= */
+        .hero-combo {
+            background: #1e1e1e;
+            border: 3px dashed #ffcc00; /* Visual cue: Looks like a coupon/deal */
+            border-radius: 15px;
+            margin: 20px auto;
+            padding: 20px;
+            width: 85%;
+            max-width: 400px;
+            box-shadow: 0 8px 20px rgba(255, 87, 34, 0.2);
+        }
+
+        .badge {
+            background-color: #ff5722;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 0.9rem;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        /* =========================================================
+           MENU GRID SECTION (Responsive Layout)
+           ========================================================= */
+        .menu-container {
+            padding: 10px 20px 100px 20px;
+            display: grid;
+            grid-template-columns: 1fr; /* Single column on mobile for high focus */
+            gap: 20px;
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        .menu-item {
+            background: #1a1a1a;
+            border-radius: 12px;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border: 1px solid #333;
+            transition: transform 0.2s ease;
+        }
+
+        .menu-item:hover {
+            transform: scale(1.02);
+            border-color: #ff5722;
+        }
+
+        .item-info {
+            text-align: left;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .item-name {
+            font-family: 'Impact', sans-serif;
+            font-size: 1.4rem;
+            color: #ffffff;
+            margin: 0;
+        }
+
+        .item-desc {
+            font-size: 0.85rem;
+            color: #aaaaaa;
+            margin: 5px 0 0 0;
+        }
+
+        .item-price {
+            color: #ffcc00;
+            font-size: 1.5rem;
+            font-weight: bold;
+            margin-left: 15px;
+        }
+
+        /* =========================================================
+           STICKY ACTION FOOTER (Always present to secure order conversion)
+           ========================================================= */
+        .footer-action {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: #1a1a1a;
+            padding: 15px 0;
+            box-shadow: 0 -5px 20px rgba(0,0,0,0.5);
+            border-top: 2px solid #ff5722;
+        }
+
+        .order-btn {
+            background-color: #ff5722;
+            color: white;
+            border: none;
+            padding: 12px 50px;
+            font-size: 1.3rem;
+            font-weight: bold;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 4px 15px rgba(255, 57, 34, 0.4);
+            font-family: 'Impact', sans-serif;
+            text-transform: uppercase;
+            transition: 0.2s;
+        }
+
+        .order-btn:hover {
+            background-color: #ffcc00;
+            color: #000000;
+            box-shadow: 0 4px 20px #ffcc00;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1 class="logo">BURGER CRUSH</h1>
+        <div class="slogan">🔥 REAL AMERICAN TASTE, STRAIGHT TO YOUR DOOR 🔥</div>
+    </div>
+
+    <div class="hero-combo">
+        <span class="badge">👑 POPULAR COMBO DEAL</span>
+        <h2 style="margin: 5px 0; color: #ffcc00; font-size: 1.8rem;">MEGA MONSTER SET</h2>
+        <p style="font-family: 'Arial', sans-serif; font-size: 0.9rem; color: #ddd; margin: 10px 0;">
+            Double Beef Burger + Large Fries + Free Coke Refill.
+        </p>
+        <div style="font-size: 2rem; color: #ff5722;">$12.99</div>
+    </div>
+
+    <h2 style="font-size: 1.8rem; margin: 30px 0 10px 0; text-transform: uppercase;">🍔 A LA CARTE MENU</h2>
+
+    <div class="menu-container">
+        
+        <div class="menu-item">
+            <div class="item-info">
+                <h3 class="item-name">CHEEZY CRUSH BURGER</h3>
+                <p class="item-desc">100% Angus beef, triple cheddar cheese, secret sauce.</p>
+            </div>
+            <div class="item-price">$8.49</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <h3 class="item-name">NASHVILLE HOT CHICKEN</h3>
+                <p class="item-desc">Extra crispy spicy chicken breast, pickles, brioche bun.</p>
+            </div>
+            <div class="item-price">$7.99</div>
+        </div>
+
+        <div class="menu-item">
+            <div class="item-info">
+                <h3 class="item-name">LOADED WAFFLE FRIES</h3>
+                <p class="item-desc">Crispy waffle fries topped with melted cheese & bacon bits.</p>
+            </div>
+            <div class="item-price">$4.99</div>
+        </div>
+
+    </div>
+
+    <div class="footer-action">
+        <button class="order-btn" onclick="triggerOrder()">⚡ ORDER NOW ⚡</button>
+    </div>
+
+    <script>
+        function triggerOrder() {
+            alert("🚀 Redirecting to Secure Online Checkout System...");
+        }
+    </script>
+
+</body>
+</html>
